@@ -23,6 +23,7 @@ My pattern is simple: find a device or service I actually use, write a proper as
 | [`aiomelcloudhome`](https://github.com/erwindouna/aiomelcloudhome) | Mitsubishi MELCloud Home AC's and heat pumps |
 | [`aioseafile`](https://github.com/erwindouna/aioseafile) | Seafile locally hosted file sync and file sharing |
 | [`python-tado`](https://github.com/erwindouna/python-tado) | Tado climate devices |
+| [`aiojumbo`](https://github.com/erwindouna/aiojumbo) | Jumbo supermarket API |
 | [`pyfirefly`](https://github.com/erwindouna/pyfirefly) | Firefly III personal finance API |
 | [`python-melcloud`](https://github.com/erwindouna/python-melcloud) | Mitsubishi MELCloud heat pumps |
 | [`truelayer2firefly`](https://github.com/erwindouna/truelayer2firefly) | TrueLayer -> Firefly III transaction sync |
